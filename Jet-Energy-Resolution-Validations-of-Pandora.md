@@ -7,12 +7,12 @@ Validation of Pandora from 05-08-16
 ***
 
 Reconstruction information used for validation: 
-1) ilcsoft v01-17-09
-2) 100 ns timing cut in the ECal and HCal
-3) Realistic digitsation in ILDCaloDigi
-4) Semi-infinite hadronic energy truncation
-5) Calibration done using PandoraAnalysis toolkit v01-02-01
-6) Pandora settings default used from ilcsoft v01-17-09
+1 ilcsoft v01-17-09
+2 100 ns timing cut in the ECal and HCal
+3 Realistic digitsation in ILDCaloDigi
+4 Semi-infinite hadronic energy truncation
+5 Calibration done using PandoraAnalysis toolkit v01-02-01
+6 Pandora settings default used from ilcsoft v01-17-09
 
 | Jet Energy / GeV | Jet Energy Resolution [%] | Jet Energy Resolution Error [%] | 
 | --- | --- | --- | 
