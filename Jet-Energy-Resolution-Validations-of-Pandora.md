@@ -24,12 +24,12 @@ Reconstruction information used for validation:
 ***
 
 Reconstruction information used for validation: 
-* ilcsoft v01-17-09, but with master branches of PandoraPFA, MarlinPandora and PandoraAnalysis as of 05-08-16 (to go into ilcsoft v01-17-10)
-* 100 ns timing cut in the ECal and HCal
-* Realistic digitsation in ILDCaloDigi
-* Semi-infinite hadronic energy truncation
-* Calibration done using PandoraAnalysis toolkit v01-02-01
-* Pandora settings default used from master branch of MarlinPandora as of 05-08-16
+* ilcsoft v01-17-09, but with master branches of PandoraPFA, MarlinPandora and PandoraAnalysis as of 05-08-16 (to go into ilcsoft v01-17-10).
+* 100 ns timing cut in the ECal and HCal.
+* Realistic digitsation in ILDCaloDigi.
+* Semi-infinite hadronic energy truncation.
+* Calibration done using PandoraAnalysis toolkit v01-02-01.
+* Pandora settings default used from master branch of MarlinPandora as of 05-08-16.
 
 | Jet Energy / GeV | Jet Energy Resolution [%] | Jet Energy Resolution Error [%] | 
 | --- | --- | --- | 
