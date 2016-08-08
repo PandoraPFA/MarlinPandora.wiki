@@ -1,8 +1,4 @@
-Welcome to the MarlinPandora wiki!
-
-***
-
-Validation of Pandora from 05-08-16
+# Validation of Pandora from 05-08-16
 
 ***
 
