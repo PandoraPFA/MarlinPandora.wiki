@@ -34,4 +34,6 @@ Reconstruction information used for validation:
 | 360 | 2.74938 | 0.0350189 |
 | 500 | 2.83334 | 0.0362031 |
 
+The degradation in performance in comparison to the master branch of 05 08 16 is due to the restriction on applying software compensation at energies above those which were used for training i.e. 100GeV in this case.
+
 ***
