@@ -34,4 +34,6 @@ Reconstruction information used for validation:
 | 360 | 2.74716  | 0.0349906 |
 | 500 | 2.82535 | 0.036101 |
 
+Degradation due to the fact that software compensation is only applied to clusters of energy less than 100 GeV as it has only been trained up to this energy.
+
 ***
